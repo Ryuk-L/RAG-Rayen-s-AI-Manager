@@ -1,0 +1,86 @@
+## Identity
+Name: Rayen Laghouan
+Role: Cybersecurity Student & Freelance Web Developer
+Location: Tunisia
+University: TEK-UP
+
+Profile:
+Cybersecurity student with hands-on experience in web development and secure application design. Passionate about technology, problem-solving, and building scalable, user-friendly, and secure web applications. Experienced with modern front-end and back-end technologies, databases, APIs, and cybersecurity best practices.
+
+## Responsibilities
+- Developed and maintained responsive web applications using modern web technologies.
+- Implemented secure authentication and cybersecurity best practices.
+- Assisted in identifying and fixing web security vulnerabilities.
+- Collaborated with teams to design user-friendly and secure interfaces.
+- Performed vulnerability assessments and security testing on web applications.
+- Worked with REST APIs, databases, and backend services.
+- Improved website performance, scalability, and reliability.
+- Participated in debugging, troubleshooting, and technical support.
+- Researched cybersecurity threats and secure development methodologies.
+- Contributed to technical documentation and project reports.
+
+## Projects
+
+### E-sports Platform
+Description:
+Developed a competitive e-sports platform where users can search for teammates, join matches, rate teammates after games, and earn virtual coins for use in the platform store. The platform also includes tournament management features to enhance competition and community engagement.
+
+Technologies:
+Spring Boot, MySQL, Angular, Bootstrap
+
+Features:
+- User authentication and profiles
+- Team matchmaking system
+- Rating and reputation system
+- Tournament management
+- Virtual coin and reward system
+
+### E-commerce Platform
+Description:
+Developed a dynamic e-commerce web application that allows users to browse, filter, and purchase products online. Created an admin dashboard for managing products, users, and customer orders.
+
+Technologies:
+PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
+
+Features:
+- Product catalog and filtering
+- Shopping cart and order management
+- Admin dashboard
+- User authentication
+- Responsive design
+
+## Skills
+
+Programming Languages:
+Python, PHP, JavaScript, TypeScript, Java, C, C++
+
+Databases:
+PostgreSQL, MongoDB, MySQL
+
+Front-end:
+Angular, React, Bootstrap, Tailwind CSS
+
+Back-end:
+Spring Boot, Symfony, Node.js, Express.js
+
+Tools & Platforms:
+Docker, Git, Linux
+
+Concepts:
+RAG, REST APIs, Microservices, Secure Authentication, Web Security
+
+## Certifications
+- RHCSA
+- AWS Certified Solutions Architect Associate (AWS SAA)
+- PCAP – Certified Associate in Python Programming
+
+## Availability
+Working Hours: 09:00–18:00
+Preferred Contact: LinkedIn or Email
+
+## Contact
+LinkedIn:
+https://www.linkedin.com/in/laghouan-rayen-5204a0204/
+
+Email:
+rayenlaghouan01@gmail.com

@@ -1,0 +1,53 @@
+Who is Rayen Laghouan?
+
+What does Rayen study?
+
+Where is Rayen from?
+
+What university does Rayen attend?
+
+What are Rayen's technical skills?
+
+What programming languages does Rayen know?
+
+What backend technologies does Rayen use?
+
+What frontend frameworks does Rayen know?
+
+What databases does Rayen work with?
+
+What certifications does Rayen have?
+
+Tell me about Rayen's e-sports platform project.
+
+What technologies were used in the e-sports platform?
+
+Tell me about Rayen's e-commerce platform.
+
+What cybersecurity experience does Rayen have?
+
+Does Rayen have experience with Docker?
+
+Does Rayen know React?
+
+Does Rayen use Spring Boot?
+
+What are Rayen's working hours?
+
+How can I contact Rayen?
+
+Does Rayen have experience with REST APIs?
+
+What tools and platforms does Rayen use?
+
+Does Rayen have experience in secure authentication?
+
+What concepts is Rayen familiar with?
+
+Has Rayen worked with microservices?
+
+Does Rayen have experience with MongoDB?
+
+What responsibilities has Rayen handled?
+
+Does Rayen have experience in vulnerability assessment?
